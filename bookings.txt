@@ -1,0 +1,44 @@
+Booking ID: 9659
+Pickup: Riyadh Airport
+Dropoff: King Fahd Road
+Distance: 15.00 km
+Date: 01/05/2026
+Status: Confirmed
+Fare: 52.50 SAR
+Driver: Ahmed Ali
+Passengers: 0
+
+---------------------------------------------
+Booking ID: 9899
+Pickup: KFUPM
+Dropoff: Mall of Dhahran
+Distance: 8.00 km
+Date: 02/05/2026
+Status: Confirmed
+Fare: 16.00 SAR
+Driver: Sara Mohammed
+Passengers: 2
+
+---------------------------------------------
+Booking ID: 3796
+Pickup: PNU
+Dropoff: Home
+Distance: 12.00 km
+Date: 13/5/2026
+Status: Pending
+Fare: 60.00 SAR
+Driver: raneem ahmad
+Passengers: 1
+
+---------------------------------------------
+Booking ID: 6827
+Pickup: r
+Dropoff: r
+Distance: 90.00 km
+Date: 07/06/2025
+Status: Pending
+Fare: 315.00 SAR
+Driver: Ahmed Ali
+Passengers: 0
+
+---------------------------------------------
